@@ -30,16 +30,40 @@ void integer_sqrt() {
     (void)root;
 }
 
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
 extern "C" int still_kite();
-extern "C" void radiant_ripple();
-extern "C" void golden_marble();
+extern "C" void clever_meadow();
+extern "C" void brisk_cove();
+extern "C" void cedar_cove();
+extern "C" void cobalt_marble();
 
 int main() {
     factorial_sum();
     gcd_triple();
     shift_left();
     integer_sqrt();
-    radiant_ripple();
-    golden_marble();
+    collect_triples();
+    count_bits();
+    clever_meadow();
+    brisk_cove();
+    cedar_cove();
+    cobalt_marble();
     return still_kite();
 }
